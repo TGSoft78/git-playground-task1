@@ -15,3 +15,7 @@ You have two uncommitted changes, both small, and neither affects how the app be
 **Already committed:** the latest commit, `c14ca41`, added `TGR_testFile` with plain text content. It isn't part of your current changes and looks like a test file, so check that you want it in the repo. A new branch made from here will include that commit, so the file could show up in your PR if the main repository doesn't already have it.
 
 The lesson suggests edits across a couple of files, but `notes.js` is the only existing file with uncommitted edits. If you remember making a change somewhere else, it wasn't saved or is already committed.
+
+## Did Claude catch the stray change?
+
+Claude caught the stray change: the `// TGR comment` line I left out of my prediction.
